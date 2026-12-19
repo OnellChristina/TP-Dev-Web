@@ -13,6 +13,70 @@
         
     
 }
+
+
+/* Effet au survol du bouton Envoyer */
+.btn-primary:hover {
+    background-color: #0dcaf0 !important;
+    border-color: #0dcaf0 !important;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Effet au survol des liens */
+.nav-link:hover {
+    color: #0dcaf0 !important;
+    transition: 0.3s;
+}
+
+/* Effet lumineux lorsque l'on clique dans un champ */
+.form-control:focus {
+    border-color: #0dcaf0 !important;
+    box-shadow: 0 0 8px rgba(13, 202, 240, 0.4) !important;
+}
+
+:root {
+    --backgroundColor: linear-gradient(135deg, #071B3A, #0B3D75, #1261A0);
+    --textColor: white;
+}
+
+body {
+    background: var(--backgroundColor);
+    color: var(--textColor);
+    min-height: 100vh;
+}
+
+/* Mode sombre */
+.sombre {
+    --backgroundColor: linear-gradient(135deg, #020617, #071B3A, #000000);
+    --textColor: #E2E8F0;
+}
+
+/* Cartes */
+.sombre .card {
+    background-color: #102A50 !important;
+    color: white !important;
+}
+
+.sombre .card-body,
+.sombre .card-title,
+.sombre .card-text {
+    color: white !important;
+}
+
+/* En-tête et pied de page */
+.sombre header,
+.sombre footer {
+    background-color: #020617 !important;
+}
+
+body.sombre {
+    background: linear-gradient(135deg, #020617, #071B3A, #000000) !important;
+    color: white !important;
+}
+
+
+
 /*
 
 * {
